@@ -9,7 +9,7 @@
     "lint": "biome lint --write ."
   },
   "dependencies": {
-    "@hono/zod-validator": "^0.7.6",
+    "@hono/zod-validator": "^0.8.0",
     "hono": "^4.12.3",
     "unzipper": "^0.12.3",
     "zod": "^4.3.6"
